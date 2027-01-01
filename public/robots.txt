@@ -5,4 +5,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://staxmap.com/sitemap.xml
+Sitemap: https://staxmap.amodmulay.com/sitemap.xml

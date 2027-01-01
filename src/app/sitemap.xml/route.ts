@@ -1,5 +1,5 @@
 
-const URL = 'https://staxmap.com';
+const URL = 'https://staxmap.amodmulay.com';
 
 function generateSiteMap() {
   const routes = [

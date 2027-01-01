@@ -5,7 +5,6 @@ import Link from 'next/link';
 export const metadata: Metadata = {
   title: 'Privacy Policy - StaxMap',
   description: 'Our privacy policy outlines how we collect, use, and protect your data when you use StaxMap.',
-  robots: 'noindex, follow',
 };
 
 export default function PrivacyPolicyPage() {
@@ -50,8 +49,9 @@ export default function PrivacyPolicyPage() {
 
       <h2>5. Contact Us</h2>
       <p>
-        For any questions or concerns regarding your privacy, you may contact us using the details on our{' '}
-        <Link href="/legal/impressum">Legal Notice</Link> page.
+        The controller under the GDPR is LST Amod Mulay, Pippinger Str. 105, 81247 München, Germany. For any questions or concerns
+        regarding your privacy, write to <a href="mailto:admin@amodmulay.com">admin@amodmulay.com</a>. See also our{' '}
+        <Link href="/legal/impressum">Legal Notice (Impressum)</Link>.
       </p>
     </>
   );

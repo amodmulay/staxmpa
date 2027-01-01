@@ -65,7 +65,7 @@ export default function RootLayout({
                 <div>
                   <h4 className="font-semibold text-foreground mb-3">Legal</h4>
                   <ul className="space-y-2 text-sm">
-                    <li><Link href="/legal/impressum" className="hover:text-primary hover:underline underline-offset-4">Legal Notice</Link></li>
+                    <li><Link href="/legal/impressum" className="hover:text-primary hover:underline underline-offset-4">Legal Notice (Impressum)</Link></li>
                     <li><Link href="/legal/privacy" className="hover:text-primary hover:underline underline-offset-4">Privacy Policy</Link></li>
                     <li><Link href="/legal/terms" className="hover:text-primary hover:underline underline-offset-4">Terms of Service</Link></li>
                     <li><Link href="/sitemap" className="hover:text-primary hover:underline underline-offset-4">Sitemap</Link></li>
