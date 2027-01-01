@@ -4,7 +4,6 @@ import type { Metadata } from 'next';
 export const metadata: Metadata = {
   title: 'Legal Notice - StaxMap',
   description: 'Legal notice and publisher information for StaxMap.',
-  robots: 'noindex, follow',
 };
 
 export default function ImpressumPage() {
@@ -12,9 +11,11 @@ export default function ImpressumPage() {
     <>
         <h1>Legal Notice (Impressum)</h1>
         
+        <p>Information according to § 5 DDG (German Digital Services Act).</p>
+
         <h2>Contact Information</h2>
         <p>
-            Amod Mulay (LST)
+            LST Amod Mulay
             <br />
             Pippinger Str. 105
             <br />
@@ -24,11 +25,11 @@ export default function ImpressumPage() {
         </p>
 
         <h2>Represented By</h2>
-        <p>Amod Mulay (LST)</p>
+        <p>LST Amod Mulay</p>
 
         <h2>Contact</h2>
         <p>
-            <strong>Email:</strong> themvpletter@gmail.com
+            <strong>Email:</strong> <a href="mailto:admin@amodmulay.com">admin@amodmulay.com</a>
         </p>
 
         <h2>Register Entry</h2>
@@ -39,19 +40,12 @@ export default function ImpressumPage() {
 
         <h2>Dispute Resolution</h2>
         <p>
-            The European Commission provides a platform for online dispute resolution (OS):{' '}
-            <a href="https://ec.europa.eu/consumers/odr" target="_blank" rel="noopener noreferrer">
-                https://ec.europa.eu/consumers/odr
-            </a>
-            .
-        </p>
-        <p>
             We are not willing or obliged to participate in dispute resolution proceedings before a consumer arbitration board.
         </p>
         
         <h2>Disclaimer - Liability for Content</h2>
         <p>
-          As a service provider, we are responsible for our own content on these pages in accordance with general laws pursuant to § 7 para. 1 TMG. According to §§ 8 to 10 TMG, however, we as a service provider are not obligated to monitor transmitted or stored third-party information or to investigate circumstances that indicate illegal activity.
+          As a service provider, we are responsible for our own content on these pages in accordance with general laws. According to Articles 4 to 8 of the EU Digital Services Act, however, we as a service provider are not obligated to monitor transmitted or stored third-party information or to investigate circumstances that indicate illegal activity.
         </p>
 
         <h2>Liability for Links</h2>
